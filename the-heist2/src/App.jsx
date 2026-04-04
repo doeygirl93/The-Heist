@@ -98,7 +98,7 @@ function Hero() {
         aria-label="Scroll down"
       >
         <span className="text-xs tracking-widest uppercase" style={{ fontFamily: "Inter, sans-serif" }}>
-          Scroll down
+          Scroll down to learn more
         </span>
         <span className="text-2xl leading-none animate-bounce">↓</span>
       </button>
@@ -118,9 +118,7 @@ function WhatThisIs() {
             The Heist is a 25‑day mission to take one project from planning to escape. 
            You’ll map the Blueprint, make the Breach, work into the Vault, 
            and pull off the Getaway -- all while logging 25 hours of real work. 
-           This is a new YSWS model designed to help you break the past 
-           jumping between small, inconsistant projects by giving you structure, checkpoints,
-           and a clear arc from idea to completion.  <br></br>
+          <br></br>
 
            <span className="text-white font-semibold">Welcome to the Crew. The job starts now.</span>
 
@@ -196,17 +194,14 @@ function WhyThisExists() {
   return (
     <section id="why" className="py-24 px-4">
       <div className="max-w-3xl mx-auto">
-        <h2 className="text-5xl md:text-6xl text-white mb-6">Why This Exists</h2>
+        <h2 className="text-5xl md:text-6xl text-white mb-6">Why Join?</h2>
         <p className="text-white/70 text-lg leading-relaxed mb-4">
           Every Hacker has a reason for choosing their projects.
            But most never make it past the first 10 hours. Or chose short easy missions that aren't challenging.
           The Heist exists to break that pattern.
           Your mission needs to be in-depth enough to make you think, adapt, and push deeper than you’re used to. 
-        So that this YSWS gives you structure, checkpoints, and a shared arc so you finish something that actually matters.
+        So this mission gives you structure, checkpoints, and a shared arc so you finish something that actually matters.
 
-        </p>
-        <p className="text-red-600 text-lg leading-relaxed">
-          The Heist exists to bridge the gap between starting and finishing
         </p>
       </div>
     </section>
@@ -220,18 +215,16 @@ function TheCrew() {
         {/* Section Header with a "Scanning" aesthetic */}
         <div className="flex items-baseline gap-4 mb-16">
           <h2 className="text-4xl md:text-5xl font-black text-white uppercase tracking-tighter">
-            The Crew
+            Join A Crew
           </h2>
-          <div className="h-[2px] flex-grow bg-red-600/20"></div>
-          <span className="font-mono text-xs text-red-500 hidden md:block">STATUS: ENCRYPTED</span>
         </div>
 
         {/* The 3-Column Tactical Grid */}
         <div className="grid md:grid-cols-3 gap-0 border border-white/10">
           
           {/* Column 1: The Concept */}
-          <div className="p-8 border-b md:border-b-0 md:border-r border-white/10 hover:bg-zinc-900/30 transition-colors">
-            <h3 className="font-mono text-red-500 text-xs mb-6 uppercase tracking-widest">[ 01. grouping ]</h3>
+          <div className="p-8 border-b md:border-b-0 md:border-r border-white/10 hover:scale-110 transition-transform">
+            <h3 className="font-mono text-red-500 text-xs mb-6 uppercase tracking-widest">[ Step 01. grouping ]</h3>
             <p className="text-white font-bold text-xl mb-4 leading-tight">Join A CREW.</p>
             <p className="text-white/60 text-sm leading-relaxed">
               When you enter The Heist, you’re placed into a Crew.
@@ -245,7 +238,7 @@ function TheCrew() {
 
           {/* Column 2: The Sidekick */}
           <div className="p-8 border-b md:border-b-0 md:border-r border-white/10 hover:bg-zinc-900/30 transition-colors">
-            <h3 className="font-mono text-red-500 text-xs mb-6 uppercase tracking-widest">[ 02. Support ]</h3>
+            <h3 className="font-mono text-red-500 text-xs mb-6 uppercase tracking-widest">[ Step 02. Support ]</h3>
             <p className="text-white font-bold text-xl mb-4 leading-tight">The SIDEKICK</p>
             <p className="text-white/60 text-sm leading-relaxed">
               Each Crew gets a <span className="text-white italic">Sidekick</span> — a helper embedded in your Slack channel. 
@@ -255,7 +248,7 @@ function TheCrew() {
 
           {/* Column 3: Transmissions */}
           <div className="p-8 hover:bg-zinc-900/30 transition-colors">
-            <h3 className="font-mono text-red-500 text-xs mb-6 uppercase tracking-widest">[ 03. Intel ]</h3>
+            <h3 className="font-mono text-red-500 text-xs mb-6 uppercase tracking-widest">[ Step 03. Intel ]</h3>
             <p className="text-white font-bold text-xl mb-4 leading-tight">Incoming Side Operations.</p>
             <p className="text-white/60 text-sm leading-relaxed">
               Throughout the 25 days, your Crew might accidenttally intercept the wrong radio Transmission into your channel. These transmission might select you for tiny optional side operations. These might be:
@@ -275,7 +268,7 @@ function TheCrew() {
           </div>
           <div className="md:w-3/4">
             <p className="text-white/50 text-sm">
-              Crews that complete side ops together are able to climb a leaderboard for BRAGGING rights. 
+              Crews that complete side ops together are able to climb a leaderboard for bragging rights. 
               It won't track hours or affect the main prizes —it’s just for fun, chaos, and showing who's the most active in their mission.
             </p>
           </div>
@@ -367,7 +360,6 @@ export default function App() {
       <style>{FONTS}</style>
       <Hero />
       <WhatThisIs />
-      <WhatsDifferent />
       <HowItWorks />
       <WhyThisExists />
       <RogueStatus />
